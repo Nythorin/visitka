@@ -2,7 +2,7 @@ import { VelocityScroll } from '@/components/magicui/scroll-based-velocity'
 const Footer = () => {
 	return (
 		<div>
-			<VelocityScroll>тут будет какая-то информация</VelocityScroll>
+			<VelocityScroll>Nythorin</VelocityScroll>
 		</div>
 	)
 }
